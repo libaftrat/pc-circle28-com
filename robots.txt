@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://libaftrat.github.io/pc-circle28-com/sitemap.xml
